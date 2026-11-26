@@ -20,7 +20,7 @@ require '../includes/header.php'; ?>
 <div class="head">
     <div>
         <h1>Tarefas</h1>
-        <p class="muted">Cadastre e acompanhe as atividades.</p>
+        <p class="muted">Cadaste e acompanhe as atividades.</p>
     </div><a class="btn" href="form.php">+ Nova tarefa</a>
 </div>
 <section class="panel">
